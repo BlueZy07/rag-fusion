@@ -1,0 +1,272 @@
+[
+  {
+    "id": "sl_food_001",
+    "text": "Kiribath is a ceremonial Sri Lankan dish made by cooking rice with coconut milk, often served on the first of the month or Sinhalese New Year.",
+    "meta": {
+      "source": "traditional_food",
+      "category": "food",
+      "country": "sri_lanka"
+    }
+  },
+  {
+    "id": "jp_place_002",
+    "text": "The Fushimi Inari Shrine in Kyoto is famous for its thousands of vermilion torii gates, which straddle a network of trails behind its main buildings.",
+    "meta": {
+      "source": "traditional_place",
+      "category": "place",
+      "country": "japan"
+    }
+  },
+  {
+    "id": "au_animal_003",
+    "text": "The Red Kangaroo is the largest of all marsupials, native to the Australian outback, and is known for its powerful hind legs and jumping abilities.",
+    "meta": {
+      "source": "traditional_place",
+      "category": "animal",
+      "country": "australia"
+    }
+  },
+  {
+    "id": "sl_place_004",
+    "text": "The Lotus Tower (Nelum Kuluna) in Colombo is a massive communication tower and a symbol of contemporary infrastructure in the city skyline.",
+    "meta": {
+      "source": "morden_place",
+      "category": "place",
+      "country": "sri_lanka"
+    }
+  },
+  {
+    "id": "jp_food_005",
+    "text": "Sushi is a staple Japanese dish consisting of specially prepared vinegared rice, usually with some sugar and salt, accompanied by a variety of ingredients like seafood.",
+    "meta": {
+      "source": "traditional_food",
+      "category": "food",
+      "country": "japan"
+    }
+  },
+  {
+    "id": "au_place_006",
+    "text": "The Sydney Opera House is a multi-venue performing arts centre at Sydney Harbour, famous for its unique shell-like architectural design.",
+    "meta": {
+      "source": "morden_place",
+      "category": "place",
+      "country": "australia"
+    }
+  },
+  {
+    "id": "sl_dance_007",
+    "text": "Kandyan dancers perform a traditional form of dance originating from the hill capital of Kandy, featuring elaborate costumes and powerful drumming.",
+    "meta": {
+      "source": "traditional_dance",
+      "category": "people",
+      "country": "sri_lanka"
+    }
+  },
+  {
+    "id": "jp_place_008",
+    "text": "Shibuya Crossing is a scrambling intersection in Tokyo known as one of the busiest pedestrian crossings in the world, illuminated by neon advertisements.",
+    "meta": {
+      "source": "morden_place",
+      "category": "place",
+      "country": "japan"
+    }
+  },
+  {
+    "id": "au_food_009",
+    "text": "Damper is a traditional Australian soda bread, historically prepared by swagmen, drovers, and stockmen by baking it in the coals of a campfire.",
+    "meta": {
+      "source": "traditional_food",
+      "category": "food",
+      "country": "australia"
+    }
+  },
+  {
+    "id": "sl_animal_010",
+    "text": "The Sri Lankan Leopard (Panthera pardus kotiya) is a leopard subspecies native to the island, commonly sighted in Yala National Park.",
+    "meta": {
+      "source": "traditional_place",
+      "category": "animal",
+      "country": "sri_lanka"
+    }
+  },
+  {
+    "id": "jp_dance_011",
+    "text": "Kabuki is a classical Japanese dance-drama known for the stylization of its drama and the elaborate make-up worn by some of its performers.",
+    "meta": {
+      "source": "traditional_dance",
+      "category": "people",
+      "country": "japan"
+    }
+  },
+  {
+    "id": "au_place_012",
+    "text": "Uluru, also known as Ayers Rock, is a massive sandstone monolith in the heart of the Northern Territory's arid 'Red Centre'.",
+    "meta": {
+      "source": "traditional_place",
+      "category": "place",
+      "country": "australia"
+    }
+  },
+  {
+    "id": "sl_food_013",
+    "text": "Kottu Rotti is a popular Sri Lankan street food made from godamba roti chopped and mixed with vegetables, egg, and meat, often prepared with a rhythmic beat.",
+    "meta": {
+      "source": "morden_food",
+      "category": "food",
+      "country": "sri_lanka"
+    }
+  },
+  {
+    "id": "jp_animal_014",
+    "text": "The Sika Deer in Nara Park are regarded as messengers of the gods in the Shinto religion and roam freely among the temples.",
+    "meta": {
+      "source": "traditional_place",
+      "category": "animal",
+      "country": "japan"
+    }
+  },
+  {
+    "id": "au_food_015",
+    "text": "The Flat White is a coffee drink consisting of espresso with microfoam, developed in Australia and New Zealand in the 1980s.",
+    "meta": {
+      "source": "morden_food",
+      "category": "food",
+      "country": "australia"
+    }
+  },
+  {
+    "id": "sl_place_016",
+    "text": "Sigiriya, or Lion Rock, is an ancient rock fortress located in the northern Matale District, famous for its frescoes and the mirror wall.",
+    "meta": {
+      "source": "traditional_place",
+      "category": "place",
+      "country": "sri_lanka"
+    }
+  },
+  {
+    "id": "jp_food_017",
+    "text": "Matcha is a finely ground powder of specially grown and processed green tea leaves, traditionally consumed in East Asia.",
+    "meta": {
+      "source": "traditional_food",
+      "category": "food",
+      "country": "japan"
+    }
+  },
+  {
+    "id": "au_animal_018",
+    "text": "The Koala is an arboreal herbivorous marsupial native to Australia, easily recognized by its stout, tailless body and large head with round, fluffy ears.",
+    "meta": {
+      "source": "traditional_place",
+      "category": "animal",
+      "country": "australia"
+    }
+  },
+  {
+    "id": "sl_people_019",
+    "text": "The Vedda people are the indigenous minority group in Sri Lanka, maintaining a distinct culture and language amidst modernization.",
+    "meta": {
+      "source": "traditional_place",
+      "category": "people",
+      "country": "sri_lanka"
+    }
+  },
+  {
+    "id": "jp_place_020",
+    "text": "Tokyo Skytree is a broadcasting and observation tower in Sumida, Tokyo, acting as a primary television and radio broadcast site.",
+    "meta": {
+      "source": "morden_place",
+      "category": "place",
+      "country": "japan"
+    }
+  },
+  {
+    "id": "au_dance_021",
+    "text": "Corroboree is a generic word for a meeting of Australian Aboriginal peoples, often involving sacred rituals and traditional dance.",
+    "meta": {
+      "source": "traditional_dance",
+      "category": "people",
+      "country": "australia"
+    }
+  },
+  {
+    "id": "sl_food_022",
+    "text": "Lamprais is a Dutch-Burgher-influenced dish featuring rice, meat curry, frikkadels, and blachan, all wrapped in a banana leaf and baked.",
+    "meta": {
+      "source": "traditional_food",
+      "category": "food",
+      "country": "sri_lanka"
+    }
+  },
+  {
+    "id": "jp_people_023",
+    "text": "Geisha are traditional Japanese female entertainers who act as hostesses and whose skills include performing various arts such as classical music and dance.",
+    "meta": {
+      "source": "traditional_dance",
+      "category": "people",
+      "country": "japan"
+    }
+  },
+  {
+    "id": "au_place_024",
+    "text": "Federation Square in Melbourne is a mixed-use development covering an area of 3.2 hectares, known for its deconstructivist architecture.",
+    "meta": {
+      "source": "morden_place",
+      "category": "place",
+      "country": "australia"
+    }
+  },
+  {
+    "id": "sl_animal_025",
+    "text": "The Sri Lankan Elephant is a distinct subspecies of the Asian elephant and holds significant cultural importance in local religious processions.",
+    "meta": {
+      "source": "traditional_place",
+      "category": "animal",
+      "country": "sri_lanka"
+    }
+  },
+  {
+    "id": "jp_food_026",
+    "text": "Omurice is a popular contemporary Japanese dish consisting of an omelette made with fried rice and topped with ketchup.",
+    "meta": {
+      "source": "morden_food",
+      "category": "food",
+      "country": "japan"
+    }
+  },
+  {
+    "id": "au_food_027",
+    "text": "Vegemite is a thick, dark brown food spread made from leftover brewers' yeast extract with various vegetable and spice additives.",
+    "meta": {
+      "source": "morden_food",
+      "category": "food",
+      "country": "australia"
+    }
+  },
+  {
+    "id": "sl_place_028",
+    "text": "Galle Fort is a historic fortification built by the Portuguese and later fortified by the Dutch, located on the southwest coast of Sri Lanka.",
+    "meta": {
+      "source": "traditional_place",
+      "category": "place",
+      "country": "sri_lanka"
+    }
+  },
+  {
+    "id": "jp_animal_029",
+    "text": "The Japanese Macaque, also known as the Snow Monkey, is famous for bathing in hot springs in Nagano during the winter.",
+    "meta": {
+      "source": "traditional_place",
+      "category": "animal",
+      "country": "japan"
+    }
+  },
+  {
+    "id": "au_place_030",
+    "text": "The Great Barrier Reef is the world's largest coral reef system, composed of over 2,900 individual reefs located in the Coral Sea.",
+    "meta": {
+      "source": "traditional_place",
+      "category": "place",
+      "country": "australia"
+    }
+  }
+]

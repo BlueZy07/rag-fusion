@@ -9,22 +9,26 @@ from typing import Literal, Optional
 from .const import OPENAI_API_KEY
 
 
-# will make a pytdantica class to get metadata ...
-VALID_CITIES = Literal["Colombo", "Kandy"]
-VALID_CATEGORIES = Literal["geography", "landmark", "climate", "history"]
+VALID_SOURCES = Literal["traditional_food", "traditional_place", "traditional_dance", "morden_food", "morden_place"]
+VALID_CATEGORIES = Literal["food", "place", "people", "animal"]
+VALID_COUNTRIES = Literal["sri_lanka", "australia", "japan"]
 
 class SearchMetadata(BaseModel):
   """
     Extracts metadata filters from a user query for vector database search.
     Only extract if clearly mentioned or implied.
   """
-  city: Optional[VALID_CITIES] = Field(
-    default=None, 
-    description="The city mentioned in the query. If no specific city is mentioned, leave as None."
+  source: Optional[VALID_SOURCES] = Field(
+    default=None,
+    description="Source of the document, one of [traditional_food, traditional_place, traditional_dance, morden_food, morden_place]"
   )
   category: Optional[VALID_CATEGORIES] = Field(
-    default=None, 
-    description="The category of information requested."
+    default=None,
+    description="Category of the document, one of [food, place, people, animal]"
+  )
+  country: Optional[VALID_COUNTRIES] = Field(
+    default=None,
+    description="Country related to the document, one of [sri_lanka, australia, japan]"
   )
 
 
@@ -57,17 +61,20 @@ class SmartRetriever:
         system="""You are an expert metadata extractor. Given a user query, 
         you need to extract relevant metadata fields to filter vector database searches.
         The possible metadata fields are:
-          - city: one of [Colombo, Kandy]
-          - category: one of [geography, landmark, climate, history]
+          - source: one of [traditional_food, traditional_place, traditional_dance, morden_food, morden_place]
+          - category: one of [food, place, people, animal]
+          - country: one of [sri_lanka, australia, japan]
+        Only extract a field if it is explicitly mentioned or can be clearly inferred from the query.
         If the query does not explicitly or implicitly mention any of these fields, 
         return None for that field.
         OUTPUT FORMAT:
-        Return the output in JSON format with keys 'city' and 'category'.
+        Return the output in JSON format with keys source, category, and country.
         If a field is not mentioned, set its value to null.
         Example Output:
         {
-          "city": "Colombo",
-          "category": null
+          "source": "traditional_food",
+          "category": null,
+          "country": "sri_lanka"
         }
         """
     )
@@ -79,17 +86,17 @@ class SmartRetriever:
   def __get_documents_chunks() -> list[str]:
     # read the data from the json file in ../data/srilankan_cities.json
     raw_data = []
-    with open(os.path.join("data", "srilankan_cities.json"), "r") as f:
-        raw_data = json.load(f)
+    with open(os.path.join("data", "data.json"), "r") as f:
+      raw_data = json.load(f)
     #
     docs = []
     for item in raw_data:
-        # Create the Document object with content and metadata
-        doc = Document(
-            page_content=item["text"],
-            metadata=item["meta"]
-        )
-        docs.append(doc)
+      # Create the Document object with content and metadata
+      doc = Document(
+        page_content=item["text"],
+        metadata={**item["meta"], "id": item["id"]}  # Add ID to metadata, later used for retrieval
+      )
+      docs.append(doc)
     #
     return docs
 
