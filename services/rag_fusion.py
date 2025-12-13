@@ -1,22 +1,22 @@
-from typing import TypedDict, List, Dict
+from typing import TypedDict, List, Dict, Annotated
 from dotenv import load_dotenv
 from langchain_openai import ChatOpenAI
 from langchain_core.messages import HumanMessage, SystemMessage
 from langgraph.graph import StateGraph, START, END
-from .chroma import VectorDB
+from operator import add
+from .chroma import SmartRetriever
 from .const import OPENAI_API_KEY
 
 
 # initialize the vector DB and retriever
-vector_db = VectorDB()
-retriever = vector_db.get_retriever()
+retriever = SmartRetriever()
 
 
 # define state for the worflow.
 class RagFusionState(TypedDict):
   original_query: str # query we got from the user!
   generated_queries: List[str] # relevant sub quries which llm generated.
-  retrieval_results: List[List[str]] # retrieved docs for each query
+  retrieval_results: Annotated[List[List[str]], add] # retrieved docs for each query
   final_docs: List[str] # final docs after fusion [RRF applied]
 
 
@@ -56,13 +56,20 @@ def generate_queries_node(state: RagFusionState) -> Dict[str | List[str]]:
 
 def retrieval_node(
   state: RagFusionState,
-) -> Dict[str | List[List[str]]]:
-  qurties: List[str] = state["generated_queries"]
-  # batch will retrieve docs for each query in concurrently.
-  all_retrieved_docs = retriever.batch(qurties)
+) -> Dict[str, List[List[str]]]:
+  queries: List[str] = state["generated_queries"]
+  all_results = []
+  #
+  for query in queries:
+    search_response = retriever.search(query)
+    documents: List[str] = []
+    for _document in search_response:
+      documents.append(_document.page_content)
+    #
+    all_results.append(documents)
   #
   return {
-    "retrieval_results": all_retrieved_docs
+    "retrieval_results": all_results
   }
 
 

@@ -1,0 +1,203 @@
+[
+  
+    {
+        "id": "colombo_001",
+        "text": "Colombo is the commercial capital and largest city of Sri Lanka by population.",
+        "meta": {
+            "source": "wikipedia",
+            "category": "geography",
+            "city": "Colombo",
+            "type": "overview"
+        }
+    },
+    {
+        "id": "colombo_002",
+        "text": "Pettah Market is a busy open-air market known for wholesale trade and vibrant street life.",
+        "meta": {
+            "source": "travel_blog",
+            "category": "landmark",
+            "city": "Colombo",
+            "type": "market"
+        }
+    },
+    {
+        "id": "colombo_003",
+        "text": "Colombo experiences a tropical rainforest climate with high humidity throughout the year.",
+        "meta": {
+            "source": "wikipedia",
+            "category": "climate",
+            "city": "Colombo",
+            "type": "weather"
+        }
+    },
+    {
+        "id": "colombo_004",
+        "text": "The Lotus Tower is the tallest self-supported structure in South Asia and a major tourist attraction.",
+        "meta": {
+            "source": "news",
+            "category": "landmark",
+            "city": "Colombo",
+            "type": "tower"
+        }
+    },
+    {
+        "id": "colombo_005",
+        "text": "Galle Face Green is a popular ocean-side urban park used for leisure, festivals, and street food.",
+        "meta": {
+            "source": "travel_guide",
+            "category": "landmark",
+            "city": "Colombo",
+            "type": "park"
+        }
+    },
+    {
+        "id": "colombo_006",
+        "text": "The National Museum of Colombo preserves Sri Lanka’s royal regalia and historical artifacts.",
+        "meta": {
+            "source": "museum_site",
+            "category": "history",
+            "city": "Colombo",
+            "type": "museum"
+        }
+    },
+    {
+        "id": "colombo_007",
+        "text": "Colombo Port is the largest and busiest port in Sri Lanka, playing a key role in regional trade.",
+        "meta": {
+            "source": "port_authority",
+            "category": "economy",
+            "city": "Colombo",
+            "type": "infrastructure"
+        }
+    },
+    {
+        "id": "colombo_008",
+        "text": "Colombo Fort is the central business district with many government and financial institutions.",
+        "meta": {
+            "source": "city_guide",
+            "category": "economy",
+            "city": "Colombo",
+            "type": "business_district"
+        }
+    },
+    {
+        "id": "kandy_001",
+        "text": "Kandy is a major city in Sri Lanka located in the Central Province and surrounded by hills.",
+        "meta": {
+            "source": "wikipedia",
+            "category": "geography",
+            "city": "Kandy",
+            "type": "overview"
+        }
+    },
+    {
+        "id": "kandy_002",
+        "text": "The Temple of the Sacred Tooth Relic is one of the most important Buddhist sites in the world.",
+        "meta": {
+            "source": "unesco",
+            "category": "religion",
+            "city": "Kandy",
+            "type": "temple"
+        }
+    },
+    {
+        "id": "kandy_003",
+        "text": "The Kandy Esala Perahera is an annual cultural festival featuring traditional dancers and elephants.",
+        "meta": {
+            "source": "culture_ministry",
+            "category": "culture",
+            "city": "Kandy",
+            "type": "festival"
+        }
+    },
+    {
+        "id": "kandy_004",
+        "text": "Kandy Lake is an artificial lake built in 1807 and is a popular scenic attraction.",
+        "meta": {
+            "source": "tourism_board",
+            "category": "landmark",
+            "city": "Kandy",
+            "type": "lake"
+        }
+    },
+    {
+        "id": "galle_001",
+        "text": "Galle is a historic coastal city located in the Southern Province of Sri Lanka.",
+        "meta": {
+            "source": "wikipedia",
+            "category": "geography",
+            "city": "Galle",
+            "type": "overview"
+        }
+    },
+    {
+        "id": "galle_002",
+        "text": "Galle Fort is a UNESCO World Heritage Site built by the Portuguese and later fortified by the Dutch.",
+        "meta": {
+            "source": "unesco",
+            "category": "history",
+            "city": "Galle",
+            "type": "fort"
+        }
+    },
+    {
+        "id": "galle_003",
+        "text": "Galle Lighthouse is one of the oldest lighthouses in Sri Lanka and a popular photography spot.",
+        "meta": {
+            "source": "travel_blog",
+            "category": "landmark",
+            "city": "Galle",
+            "type": "lighthouse"
+        }
+    },
+    {
+        "id": "jaffna_001",
+        "text": "Jaffna is the cultural capital of the Northern Province of Sri Lanka.",
+        "meta": {
+            "source": "wikipedia",
+            "category": "geography",
+            "city": "Jaffna",
+            "type": "overview"
+        }
+    },
+    {
+        "id": "jaffna_002",
+        "text": "Nallur Kandaswamy Temple is a significant Hindu temple known for its annual festival.",
+        "meta": {
+            "source": "temple_site",
+            "category": "religion",
+            "city": "Jaffna",
+            "type": "temple"
+        }
+    },
+    {
+        "id": "jaffna_003",
+        "text": "Jaffna cuisine is known for its spicy flavors and extensive use of seafood and spices.",
+        "meta": {
+            "source": "food_blog",
+            "category": "food",
+            "city": "Jaffna",
+            "type": "cuisine"
+        }
+    },
+    {
+        "id": "nuwaraeliya_001",
+        "text": "Nuwara Eliya is known as 'Little England' due to its cool climate and colonial architecture.",
+        "meta": {
+            "source": "tourism_board",
+            "category": "climate",
+            "city": "Nuwara Eliya",
+            "type": "overview"
+        }
+    },
+    {
+        "id": "nuwaraeliya_002",
+        "text": "Tea plantations dominate the landscape of Nuwara Eliya and produce world-famous Ceylon tea.",
+        "meta": {
+            "source": "tea_board",
+            "category": "economy",
+            "city": "Nuwara Eliya",
+            "type": "agriculture"
+        }
+    }
+]
